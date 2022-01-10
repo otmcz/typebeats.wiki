@@ -2,12 +2,15 @@
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't use certain features without logging in.
-* Logged in users are directed to their user dashboard which displays a feed of questions/asked questions by user.
-* Logged out users are directed a sign in/ sign up page. 
+* Logged in users are directed to their homepage which will display the most popular beats available on typebeats.
+* Logged out users are directed a sign-in/sign-up page. 
 
 ## 2. Hosting on Heroku
 
 ## 3. Beats
-* Logged in users can upload/remove beats.
+* Logged in users can upload beats for other users to stream.
 * Logged in users can edit and delete their own beats.
-* Logged in users can listen to beats created by other users.
+* Logged in/Logged out users can listen to beats created by other users.
+
+## 4. Playing beats continuously via Audio Play
+* Logged in/Logged out users will be able to listen to beats via an audio player. The audio player will give the user the preference to pause, go back, skip forward or skip the beat completely.
