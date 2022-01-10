@@ -17,7 +17,7 @@
 | imageUrl | varchar | not null |
 | audioUrl | varchar | not null |
 | userId | integer | not null, foreign key |
-| keyId | varchar | not null, foreign key |
+| keyId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
 * `userId` references `users` table
@@ -53,4 +53,5 @@
 | id | integer | not null, primary key |
 | key | varchar | not null |
 | beatId | integer | not null, foreign key |
-* `userId` references `users` table
+* `beatId` references `beats` table
+
