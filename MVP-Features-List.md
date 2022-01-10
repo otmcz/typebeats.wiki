@@ -12,5 +12,5 @@
 * Logged in users can edit and delete their own beats.
 * Logged in/Logged out users can listen to beats created by other users.
 
-## 4. Playing beats continuously via Audio Play
+## 4. Playing beats continuously via an Audio Player
 * Logged in/Logged out users will be able to listen to beats via an audio player. The audio player will give the user the preference to pause, go back, skip forward or skip the beat completely.
