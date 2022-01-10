@@ -1,1 +1,1 @@
-Welcome to the typeBeats wiki!
+Welcome to the typebeats wiki!
