@@ -21,7 +21,7 @@
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
 * `userId` references `users` table
-* `keyId` references `key` table
+* `keyId` references `keys` table
 
 # `comments`
 | column name | data type | details |
