@@ -17,11 +17,12 @@
 | imageUrl | varchar | not null |
 | audioUrl | varchar | not null |
 | userId | integer | not null, foreign key |
-| keyId | integer | not null, foreign key |
+| key| integer | not null, foreign key |
+| genreId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
 * `userId` references `users` table
-* `keyId` references `keys` table
+* `genreId` references `genres` table
 
 # `comments`
 | column name | data type | details |
@@ -47,11 +48,10 @@
 * `beatId` references `beats` table
 * Unique indexed on `[userId, beatId]`
 
-# `keys`
+# `genres`
 | column name | data type | details |
 |-------------|-----------|---------|
 | id | integer | not null, primary key |
-| key | varchar | not null |
-| beatId | integer | not null, foreign key |
-* `beatId` references `beats` table
+| name | varchar | not null, primary key |
+
 
