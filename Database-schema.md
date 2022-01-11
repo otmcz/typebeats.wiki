@@ -17,7 +17,7 @@
 | imageUrl | varchar | not null |
 | audioUrl | varchar | not null |
 | userId | integer | not null, foreign key |
-| key| integer | not null, foreign key |
+| key| varchar(5) | not nul |
 | genreId | integer | not null, foreign key |
 | createdAt | timestamp | not null |
 | updatedAt | timestamp |not null |
